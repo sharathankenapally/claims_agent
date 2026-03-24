@@ -1,0 +1,254 @@
+openapi: 3.1.0
+info:
+  title: Api
+  version: 0.1.0
+  description: Claims Agent API
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: claims
+    description: Claims agent operations
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+
+  /claims:
+    get:
+      operationId: listClaims
+      tags: [claims]
+      summary: List all claims
+      responses:
+        "200":
+          description: List of claims
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Claim"
+    post:
+      operationId: createClaim
+      tags: [claims]
+      summary: Submit a new denied claim for processing
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateClaimBody"
+      responses:
+        "201":
+          description: Claim created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Claim"
+
+  /claims/{id}:
+    get:
+      operationId: getClaim
+      tags: [claims]
+      summary: Get a claim by ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Claim details
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Claim"
+        "404":
+          description: Not found
+
+  /claims/{id}/process:
+    post:
+      operationId: processClaim
+      tags: [claims]
+      summary: Run the full multi-step agent pipeline on a claim
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Pipeline result with all agent steps
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PipelineResult"
+
+  /claims/samples/load:
+    post:
+      operationId: loadSampleClaims
+      tags: [claims]
+      summary: Load sample denied claims and policy data into the database
+      responses:
+        "200":
+          description: Samples loaded
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  claimsLoaded:
+                    type: integer
+                required:
+                  - message
+                  - claimsLoaded
+
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+
+    CreateClaimBody:
+      type: object
+      properties:
+        patientName:
+          type: string
+        claimNumber:
+          type: string
+        denialReason:
+          type: string
+        serviceDate:
+          type: string
+        procedureCode:
+          type: string
+        diagnosisCode:
+          type: string
+        providerName:
+          type: string
+        insurerName:
+          type: string
+        amountBilled:
+          type: number
+        rawDenialText:
+          type: string
+      required:
+        - patientName
+        - claimNumber
+        - denialReason
+        - rawDenialText
+
+    Claim:
+      type: object
+      properties:
+        id:
+          type: integer
+        patientName:
+          type: string
+        claimNumber:
+          type: string
+        denialReason:
+          type: string
+        serviceDate:
+          type: string
+          nullable: true
+        procedureCode:
+          type: string
+          nullable: true
+        diagnosisCode:
+          type: string
+          nullable: true
+        providerName:
+          type: string
+          nullable: true
+        insurerName:
+          type: string
+          nullable: true
+        amountBilled:
+          type: number
+          nullable: true
+        rawDenialText:
+          type: string
+        status:
+          type: string
+          enum: [pending, processing, completed, failed]
+        denialType:
+          type: string
+          nullable: true
+        recommendation:
+          type: string
+          nullable: true
+        relevantPolicies:
+          type: array
+          nullable: true
+          items:
+            type: string
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+      required:
+        - id
+        - patientName
+        - claimNumber
+        - denialReason
+        - rawDenialText
+        - status
+        - createdAt
+        - updatedAt
+
+    AgentStep:
+      type: object
+      properties:
+        agentName:
+          type: string
+        input:
+          type: string
+        output:
+          type: string
+        reasoning:
+          type: string
+          nullable: true
+        durationMs:
+          type: number
+      required:
+        - agentName
+        - input
+        - output
+        - durationMs
+
+    PipelineResult:
+      type: object
+      properties:
+        claim:
+          $ref: "#/components/schemas/Claim"
+        steps:
+          type: array
+          items:
+            $ref: "#/components/schemas/AgentStep"
+        totalDurationMs:
+          type: number
+      required:
+        - claim
+        - steps
+        - totalDurationMs

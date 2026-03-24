@@ -1,0 +1,17 @@
+packages:
+  "framer-motion": "For smooth page transitions and step-by-step pipeline animations"
+  "recharts": "For dashboard statistical charts"
+  "date-fns": "For formatting claim and process dates"
+  "clsx": "For conditional class merging"
+  "tailwind-merge": "For conditional class merging alongside clsx"
+  "react-hook-form": "For robust form state management"
+  "@hookform/resolvers": "For Zod schema validation in forms"
+
+images:
+  - path: "artifacts/claims-dashboard/public/images/auth-bg.png"
+    description: "Dark, moody abstract background with deep navy and cyan glowing mesh gradients, healthcare technology vibe"
+    aspect_ratio: "16:9"
+
+notes:
+  - "Importing API hooks from @workspace/api-client-react as standard monorepo setup dictates."
+  - "Theme is built as a dark mode specific palette matching a premium healthcare SaaS."
