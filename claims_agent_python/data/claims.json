@@ -1,0 +1,52 @@
+[
+  {
+    "id": "CLM-2024-001",
+    "patient": "Maria Johnson",
+    "provider": "Orthopedic Specialists Group",
+    "insurer": "BlueCross BlueShield",
+    "procedure_code": "27447",
+    "diagnosis_code": "M17.11",
+    "amount_billed": 32000,
+    "denial_text": "Claim denied: Total knee replacement (CPT 27447) deemed not medically necessary. Conservative treatment options including physical therapy and anti-inflammatory medications have not been exhausted. Documentation submitted does not demonstrate failure of at least six months of conservative management prior to surgical intervention."
+  },
+  {
+    "id": "CLM-2024-002",
+    "patient": "Robert Chen",
+    "provider": "Advanced Imaging Center",
+    "insurer": "Aetna Health",
+    "procedure_code": "70553",
+    "diagnosis_code": "G35",
+    "amount_billed": 4200,
+    "denial_text": "Claim denied: MRI Brain with and without contrast (CPT 70553) requires prior authorization per plan benefits. Services were rendered without obtaining required pre-certification. Retroactive authorization is not available for this service type under the member's current benefit plan."
+  },
+  {
+    "id": "CLM-2024-003",
+    "patient": "Sarah Thompson",
+    "provider": "Downtown Medical Associates",
+    "insurer": "UnitedHealthcare",
+    "procedure_code": "99213",
+    "diagnosis_code": "J45.20",
+    "amount_billed": 280,
+    "denial_text": "Claim denied: Provider Downtown Medical Associates is not contracted with UnitedHealthcare's network. Patient selected an out-of-network provider without referral or documented emergency. Out-of-network cost-sharing applies. See your Summary of Benefits for applicable deductible and coinsurance."
+  },
+  {
+    "id": "CLM-2024-004",
+    "patient": "James Williams",
+    "provider": "City Emergency Room",
+    "insurer": "Humana",
+    "procedure_code": "99285",
+    "diagnosis_code": "S72.001A",
+    "amount_billed": 2800,
+    "denial_text": "Claim denied: Services rendered on 06/10/2023 were submitted on 03/15/2024, exceeding the 180-day timely filing limit outlined in the member agreement. Claims must be submitted within 180 days of the date of service. A timely filing exception requires documented proof of a prior submission attempt."
+  },
+  {
+    "id": "CLM-2024-005",
+    "patient": "Angela Martinez",
+    "provider": "Regional Cancer Center",
+    "insurer": "Cigna",
+    "procedure_code": "96413",
+    "diagnosis_code": "C50.911",
+    "amount_billed": 8500,
+    "denial_text": "Claim denied: Chemotherapy administration (CPT 96413) with diagnosis C50.911 was billed with an incompatible modifier combination. Modifier 59 and modifier 91 cannot be reported together under the current CMS bundling edits. Please review the correct modifier usage and resubmit with supporting documentation."
+  }
+]

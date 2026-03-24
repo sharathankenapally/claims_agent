@@ -1,0 +1,32 @@
+MEDICAL NECESSITY POLICY (POL-MN-001)
+Services must be clinically appropriate, evidence-based, and necessary for the diagnosis or treatment of an illness or injury. A service is not medically necessary if it is experimental, investigational, or can be safely deferred in favor of conservative alternatives. For musculoskeletal surgical procedures, the member must have completed a minimum of six (6) months of documented conservative management — including physical therapy, NSAIDs, and activity modification — before surgical intervention will be approved, unless contraindicated.
+
+PRIOR AUTHORIZATION REQUIREMENTS (POL-PA-001)
+The following service categories require prior authorization before delivery: inpatient admissions, high-cost outpatient imaging (MRI, CT, PET), specialty medications on the Step Therapy list, durable medical equipment over $500, and all elective surgical procedures. Failure to obtain authorization prior to service may result in full denial. Emergency services are exempt. Retroactive authorization requests are reviewed only when the provider demonstrates that the urgency of the clinical situation made prior review impossible.
+
+PRIOR AUTHORIZATION — RETROACTIVE REQUESTS (POL-PA-002)
+Retroactive authorization may be granted in the following circumstances: (1) medical emergency where treatment delay would have posed immediate risk to life or limb; (2) services rendered in an out-of-area emergency facility; (3) administrative error documented and verified by the plan. Requests must be submitted within 30 calendar days of service with clinical notes, operative reports, and a written statement of the emergency circumstance.
+
+OUT-OF-NETWORK BENEFITS (POL-OON-001)
+Members who receive non-emergency services from providers outside the plan's contracted network are subject to higher cost-sharing, including a separate out-of-network deductible and coinsurance. The plan will consider gap exception requests when no in-network provider with the required specialty is available within 50 miles of the member's residence, or when the member is mid-course in an active treatment plan with an out-of-network provider. Gap exception requests must be submitted before services are rendered.
+
+TIMELY FILING REQUIREMENTS (POL-TF-001)
+In-network providers must submit claims within 180 days of the date of service. Out-of-network claims, or claims involving coordination of benefits with a primary payer, must be submitted within 365 days. Timely filing exceptions will be considered when the provider submits documented evidence of a prior timely submission attempt (e.g., a payer rejection notice with timestamp, or electronic submission confirmation). Natural disasters and declared public health emergencies may extend these windows.
+
+TIMELY FILING — EXCEPTIONS PROCESS (POL-TF-002)
+To request a timely filing exception, submit the original claim with a written exception request that includes: (1) a copy of the original submission confirmation or electronic claim acknowledgement, (2) a brief narrative explaining the delay, and (3) any supporting documentation such as coordination of benefits explanation of benefits from the primary payer. Exceptions are reviewed within 30 business days.
+
+COVERAGE EXCLUSIONS (POL-CE-001)
+The following services are explicitly excluded from coverage under all plan tiers: cosmetic and aesthetic procedures with no documented functional impairment, experimental therapies not approved by an FDA-recognized clinical pathway, personal comfort items, and services rendered by a family member. Reconstructive procedures following mastectomy, accidental injury, or congenital defect are covered subject to medical necessity review.
+
+MEDICAL CODING AND BILLING ACCURACY (POL-CB-001)
+Claims must be submitted using the correct Current Procedural Terminology (CPT) codes, ICD-10-CM diagnosis codes, and HCPCS Level II codes consistent with the services rendered. Modifier use must comply with CMS National Correct Coding Initiative (NCCI) edits. Incompatible modifier combinations or unbundling of globally packaged services will result in denial or partial payment. Providers may resubmit corrected claims within 180 days of the original denial date. Corrected claims must be clearly marked "CORRECTED CLAIM" with the original claim number referenced.
+
+APPEALS RIGHTS AND PROCESS (POL-AP-001)
+Members and providers have the right to appeal any adverse coverage determination within 180 days of receiving the Explanation of Benefits. The appeals process includes: (1) First-level internal appeal — reviewed by a clinical reviewer not involved in the original decision, with a decision issued within 30 calendar days (72 hours for urgent/expedited appeals); (2) Second-level internal appeal; (3) Independent external review by a state-certified Independent Review Organization (IRO). Appeals must be submitted in writing and should include all clinical documentation supporting the medical necessity of the service.
+
+COORDINATION OF BENEFITS (POL-COB-001)
+When a member is covered by more than one health insurance plan, this plan follows industry-standard COB rules to determine payment order. The primary plan pays first up to its coverage limits; the secondary plan pays remaining eligible expenses up to the member's total out-of-pocket maximum. Members must disclose all other insurance coverage upon enrollment and at any coverage change. Failure to report secondary coverage may result in recovery of overpayments. COB claims must include the primary payer's Explanation of Benefits (EOB).
+
+DUPLICATE CLAIM POLICY (POL-DC-001)
+A claim is considered a duplicate if it matches a previously processed claim on the same date of service, procedure code, and provider within the plan year. Duplicate claims are automatically denied to prevent overpayment. If the provider believes a denial was issued in error (e.g., a resubmission following a correction), the claim must be clearly marked "CORRECTED CLAIM" and include the original claim reference number. Providers should contact provider relations within 90 days of the duplicate denial if the original claim has not been adjudicated.

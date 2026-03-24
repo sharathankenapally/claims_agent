@@ -1,0 +1,11 @@
+# LLM client — OpenAI SDK (also compatible with vLLM's OpenAI-compatible server)
+openai>=1.30.0
+
+# Semantic embeddings
+sentence-transformers>=3.0.0
+
+# Vector similarity search
+faiss-cpu>=1.8.0
+
+# NumPy (transitive, pinned for ABI compatibility)
+numpy>=1.26.0,<3.0.0
